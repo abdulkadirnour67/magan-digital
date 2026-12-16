@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
@@ -9,6 +9,7 @@
   <meta property="og:title" content="Magan Digital — Where Creativity Meets Growth" data-so-content="Magan Digital — Halka Hal-abuurka iyo Kobocu ku Kulmaan">
   <meta property="og:description" content="Creative design, digital marketing, websites, and smart systems for growing businesses." data-so-content="Naqshad hal-abuur leh, suuqgeyn dijitaal ah, mareego iyo nidaamyo casri ah oo loogu talagalay ganacsiyada koraya.">
   <title data-so="Magan Digital — Halka Hal-abuurka iyo Kobocu ku Kulmaan">Magan Digital — Where Creativity Meets Growth</title>
+  <link rel="icon" type="image/png" href="assets/images/magan-icon.png">
   <script>
     try {
       if (localStorage.getItem("magan-theme") === "light") {
@@ -59,7 +60,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#home">
-        <img src="assets/images/magan-logo.png" alt="Magan Digital home" width="528" height="204" data-so-alt="Bogga hore ee Magan Digital">
+        <img src="assets/images/magan-logo-transparent.png" data-light-src="assets/images/magan-logo-transparent.png" alt="Magan Digital home" width="528" height="204" data-so-alt="Bogga hore ee Magan Digital">
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-so-aria-label="Menu-ga ugu weyn">
         <a href="#home" aria-current="location" data-so="Bogga hore">Home</a>
@@ -70,6 +71,7 @@
         <a class="nav-contact" href="#contact" data-so="Xiriir">Contact</a>
       </nav>
       <div class="header-actions">
+        <!-- Language switch is hidden for MVP; remove 'hidden' to enable language selection in production -->
         <div class="language-switch" role="group" aria-label="Language" data-so-aria-label="Luqadda" hidden>
           <button class="language-option" type="button" lang="en" aria-label="English" aria-pressed="true" data-language="en">
             <svg class="language-flag flag-gb" aria-hidden="true"><use href="#flag-gb"></use></svg>
@@ -82,6 +84,7 @@
           <svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg>
         </button>
         <a class="button button-outline header-contact" href="#contact" data-so="Aan wada hadalno">Let’s talk <svg class="icon" aria-hidden="true"><use href="#i-up-right"></use></svg></a>
+        <a class="button button-primary admin-login-button" href="http://localhost:5173" target="_blank" rel="noopener" data-so="Gal maamulka">Admin login <svg class="icon" aria-hidden="true"><use href="#i-up-right"></use></svg></a>
         <button class="menu-toggle icon-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden>
           <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
         </button>
@@ -284,7 +287,7 @@
             <h2 id="packages-title" data-so="Xirmooyinka kobcinta baraha bulshada">Social media growth packages<span class="accent">.</span></h2>
           </div>
         </div>
-        <div class="package-grid">
+        <div class="package-grid" id="package-grid">
           <article class="package-card" id="basic-boost" tabindex="-1">
             <h3>Basic Boost</h3>
             <p class="package-price" data-so="/ bishii"><strong>$100</strong> / month</p>
@@ -418,6 +421,19 @@
       </div>
     </section>
 
+    <section class="section customers" id="customers" aria-labelledby="customers-title">
+      <div class="container">
+        <div class="section-header customers-header">
+          <div><p class="eyebrow section-label" data-so="Macaamiisheena">Our customers</p><h2 id="customers-title" data-so="Shirkadaha nagu kalsoon">Trusted by growing organizations<span class="accent">.</span></h2></div>
+          <p data-so="Waxaan la shaqaynaa hay’ado iyo ganacsiyo doonaya xalal dijitaal ah oo tayo leh.">We work with organizations and businesses that value thoughtful digital solutions.</p>
+        </div>
+        <div class="customer-grid">
+          <article class="customer-card"><img src="assets/images/customers/nira-logo.png" alt="NIRA logo" loading="lazy"><div class="customer-overlay"><strong>NIRA</strong><span>Digital identity services</span></div></article>
+          <article class="customer-card"><img src="assets/images/customers/hormuud-university.jpg" alt="Hormuud University logo" loading="lazy"><div class="customer-overlay"><strong>Hormuud University</strong><span>Education and technology</span></div></article>
+        </div>
+      </div>
+    </section>
+
     <section class="section commitment" id="commitment" aria-labelledby="commitment-title">
       <div class="container about-grid">
         <div>
@@ -482,13 +498,19 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
+      <div class="footer-map"><iframe title="Magan Digital location map" src="https://www.google.com/maps?q=Mogadishu%2C%20Somalia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a class="footer-map-email" href="mailto:magandigital@gmail.com">magandigital@gmail.com</a></div>
       <a class="wordmark" href="#home">
-        <img src="assets/images/magan-logo.png" alt="Magan Digital home" width="528" height="204" loading="lazy" data-so-alt="Bogga hore ee Magan Digital">
+        <img src="assets/images/magan-logo-white.png" alt="Magan Digital home" width="528" height="204" loading="lazy" data-so-alt="Bogga hore ee Magan Digital">
       </a>
+      <div class="footer-journey">
+        <h2>Be part of our journey</h2>
+        <p>Get useful digital ideas and updates in your inbox.</p>
+        <a href="mailto:magandigital@gmail.com">magandigital@gmail.com</a>
+      </div>
       <nav class="footer-nav" aria-label="Footer navigation" data-so-aria-label="Xiriiriyeyaasha gunta bogga">
         <a href="#about" data-so="Nagu saabsan">About</a><a href="#services" data-so="Adeegyada">Services</a><a href="#packages" data-so="Xirmooyinka">Packages</a><a href="#projects" data-so="Mashaariicda">Work</a><a href="#testimonials" data-so="Ra’yiga macaamiisha">Testimonials</a><a href="#contact" data-so="Xiriir">Contact</a>
       </nav>
-      <p>© <span id="year">2026</span> Magan Digital.</p>
+      <p class="footer-clock" aria-label="Copyright and current date and time">© <span id="year">2026</span> Magan Digital. <span aria-hidden="true">·</span> <span id="footer-clock">14-Dec-2026 17:55:50</span></p>
     </div>
   </footer>
 </body>

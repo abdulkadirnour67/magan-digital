@@ -1,0 +1,81 @@
+module.exports = {
+  home: {
+    kicker: { en: 'Creative digital agency', so: 'Wakaalad dijitaal oo hal-abuur leh' },
+    titleStart: { en: 'Where Creativity', so: 'Halka Hal-abuurka' },
+    titleEnd: { en: 'Meets Growth', so: 'iyo Kobocu ku Kulmaan' },
+    description: { en: 'We help businesses build strong brands and grow through creative design, digital marketing, websites, and custom business systems.', so: 'Waxaan ganacsiyada ka caawinnaa inay dhistaan summado xooggan oo ay koraan, annagoo u qabanna naqshad hal-abuur leh, suuqgeyn dijitaal ah, mareego iyo nidaamyo ganacsi oo loo habeeyey baahidooda.' },
+    primaryCta: { en: 'Explore packages', so: 'Eeg xirmooyinka' },
+    secondaryCta: { en: 'Start a project', so: 'Bilow mashruuc' },
+    planTitle: { en: 'Monthly plans', so: 'Xirmooyinka billaha ah' },
+    planSubtitle: { en: 'Social media growth', so: 'Kobcinta baraha bulshada' },
+    findService: { en: 'Find a service', so: 'Hel adeeg kugu habboon' }
+  },
+  about: {
+    kicker: { en: 'Company profile', so: 'Warbixinta shirkadda' },
+    title: { en: 'About Magan Digital', so: 'Ku saabsan Magan Digital' },
+    description: { en: 'Magan Digital is a creative digital agency that helps businesses build strong brands and achieve sustainable growth. We bring creativity and technology together across graphic design, branding, video editing, motion graphics, social media management, digital marketing, website development, web applications, and business management systems.', so: 'Magan Digital waa wakaalad dijitaal oo hal-abuur leh oo ganacsiyada ka caawisa inay dhistaan summado xooggan oo ay gaaraan koboc waara. Waxaan isku darnaa hal-abuur iyo tignoolajiyad si aan u bixino naqshad garaafeed, aqoonsiga summadaha, tafatirka fiidyowga, garaafyo dhaqdhaqaaq leh, maamulka baraha bulshada, suuqgeyn dijitaal ah, dhisidda mareegaha, barnaamijyada webka iyo nidaamyada maamulka ganacsiga.' },
+    visionTitle: { en: 'Our vision', so: 'Aragtideenna' },
+    visionText: { en: 'To become one of the leading creative digital agencies in Somalia and East Africa, helping businesses grow sustainably through design, innovation, strategic marketing, and digital technology.', so: 'Inaan ka mid noqonno wakaaladaha dijitaalka ee hormuudka ka ah Soomaaliya iyo Bariga Afrika, annagoo ganacsiyada ka caawinayna inay gaaraan koboc waara oo ku dhisan naqshad, hal-abuur, suuqgeyn qorshaysan iyo tignoolajiyad dijitaal ah.' },
+    missionTitle: { en: 'Our mission', so: 'Hadafkeenna' },
+    missionText: { en: 'To help businesses build strong brands and achieve measurable growth through high-quality design, video, social media management, and development. We focus on creativity, professionalism, innovation, and long-term partnerships, with reliable solutions tailored to each client’s goals.', so: 'Inaan ganacsiyada ka caawinno inay dhistaan summado xooggan oo ay gaaraan koboc la qiyaasi karo, annagoo bixinayna naqshad iyo fiidyow tayo leh, maamulidda baraha bulshada iyo horumarinta mareegaha iyo nidaamyada. Waxaan xoogga saarnaa hal-abuurka, xirfadda iyo iskaashiga muddada dheer, annagoo adeegyada ku salaynayna yoolalka macmiil kasta.' }
+  },
+  approach: {
+    title: { en: 'Why choose us', so: 'Maxaad noo dooranaysaa' },
+    reason1Title: { en: 'Fast delivery', so: 'Adeeg degdeg ah' }, reason1Text: { en: 'We deliver quickly without compromising quality.', so: 'Shaqada si degdeg ah ayaan u dhammaystirnaa annagoo ilaalinayna tayada.' },
+    reason2Title: { en: 'Creativity and innovation', so: 'Hal-abuur iyo fikrado cusub' }, reason2Text: { en: 'We create original, modern designs that help your brand stand out.', so: 'Waxaan samaynaa naqshado cusub oo casri ah si summaddaadu uga dhex muuqato kuwa kale.' },
+    reason3Title: { en: 'Professional quality', so: 'Tayo xirfadeed' }, reason3Text: { en: 'We bring care, creativity, and attention to detail to every project.', so: 'Mashruuc kasta waxaan u qabannaa si taxaddar iyo hal-abuur leh, annagoo fiiro gaar ah siinayna faahfaahinta.' },
+    reason4Title: { en: 'Client-focused approach', so: 'U adeegidda macmiilka' }, reason4Text: { en: 'We listen to your goals and develop solutions around your business needs.', so: 'Waxaan dhegeysannaa yoolalkaaga, dabadeedna waxaan kuu samaynaa xal ku habboon baahida ganacsigaaga.' },
+    valuesTitle: { en: 'Our core values', so: 'Qiyamkeenna' },
+    value1Title: { en: 'Quality', so: 'Tayo' }, value1Text: { en: 'We pay attention to every detail.', so: 'Faahfaahin kasta waxaan siinnaa fiiro gaar ah.' },
+    value2Title: { en: 'Creativity', so: 'Hal-abuur' }, value2Text: { en: 'We turn ideas into distinctive visual work.', so: 'Fikradaha waxaan u beddelnaa naqshado gaar ah oo indhaha qabsada.' },
+    value3Title: { en: 'Integrity', so: 'Daacadnimo' }, value3Text: { en: 'We build trust through honest, transparent work.', so: 'Kalsooni ayaan ku dhisnaa shaqo daacad ah oo hufan.' },
+    value4Title: { en: 'Innovation', so: 'Cusboonaysiin' }, value4Text: { en: 'We embrace fresh ideas and modern technology.', so: 'Waxaan soo dhoweynaa fikradaha cusub iyo tignoolajiyada casriga ah.' },
+    value5Title: { en: 'Excellence', so: 'Heer sare' }, value5Text: { en: 'We aim for a high standard in every project.', so: 'Mashruuc kasta waxaan ku dadaalnaa inuu gaaro heer sare.' },
+    value6Title: { en: 'Collaboration', so: 'Iskaashi' }, value6Text: { en: 'We work closely with clients toward shared goals.', so: 'Waxaan si dhow ula shaqaynaa macaamiisha si aan u gaarno yoolal wadajir ah.' }
+  },
+  services: {
+    kicker: { en: 'Our services', so: 'Adeegyadeenna' }, title: { en: 'What we do', so: 'Waxaan qabanno' },
+    intro: { en: 'Creative work, marketing, and technology for the way your business operates and grows.', so: 'Naqshad, suuqgeyn iyo tignoolajiyad la jaanqaadaysa shaqada iyo koboca ganacsigaaga.' },
+    title1: { en: 'Creative Design Services', so: 'Adeegyada naqshadaynta' }, title2: { en: 'Video & Motion Graphics', so: 'Fiidyow iyo garaafyo dhaqdhaqaaq leh' }, title3: { en: 'Digital Marketing', so: 'Suuqgeynta dijitaalka' }, title4: { en: 'Website Development', so: 'Dhisidda mareegaha' }, title5: { en: 'Web Application Development', so: 'Horumarinta barnaamijyada webka' }, title6: { en: 'Systems Development', so: 'Horumarinta nidaamyada' },
+    items1: { en: ['Graphic design', 'Branding and visual identity', 'Social media post design', 'Business promotional designs'], so: ['Naqshad garaafeed', 'Dhisidda summadda iyo aqoonsigeeda muuqaalka', 'Naqshadaynta qoraallada baraha bulshada', 'Naqshadaha xayeysiinta ganacsiga'] },
+    items2: { en: ['Professional video editing', 'Motion graphics', 'Promotional videos', 'Business advertisement videos'], so: ['Tafatirka fiidyowga ee xirfadaysan', 'Garaafyo dhaqdhaqaaq leh', 'Fiidyowyada bandhigga', 'Fiidyowyada xayeysiinta ganacsiga'] },
+    items3: { en: ['Social media management', 'Social media marketing', 'Content creation', 'Social media strategy'], so: ['Maamulka baraha bulshada', 'Suuqgeynta baraha bulshada', 'Abuurista nuxurka', 'Qorshaynta baraha bulshada'] },
+    items4: { en: ['Website design and development', 'Business websites', 'Company profile websites', 'Portfolio websites', 'E-commerce websites', 'Responsive website development'], so: ['Naqshadaynta iyo dhisidda mareegaha', 'Mareegaha ganacsiga', 'Mareegaha lagu soo bandhigo shirkadaha', 'Mareegaha lagu soo bandhigo mashaariicda', 'Mareegaha dukaamada onlaynka ah', 'Mareego ku habboon shaashadaha kala duwan'] },
+    items5: { en: ['Custom web applications', 'Interactive business applications', 'Online booking applications', 'Customer management applications', 'Administrative dashboards'], so: ['Barnaamijyo web oo gaar loo habeeyey', 'Barnaamijyo ganacsi oo isdhexgal leh', 'Barnaamijyada qabsashada adeegga onlaynka', 'Barnaamijyada maamulka macaamiisha', 'Bogagga maamulka iyo warbixinta'] },
+    items6: { en: ['School management systems', 'Hospital management systems', 'Hotel management systems', 'Inventory management systems', 'Employee management systems', 'Business management systems', 'Custom management systems'], so: ['Nidaamyada maamulka dugsiyada', 'Nidaamyada maamulka isbitaallada', 'Nidaamyada maamulka hoteellada', 'Nidaamyada maamulka kaydka', 'Nidaamyada maamulka shaqaalaha', 'Nidaamyada maamulka ganacsiga', 'Nidaamyo maamul oo gaar loo habeeyey'] }
+  },
+  packages: {
+    kicker: { en: 'Monthly plans', so: 'Qorshayaasha billaha ah' }, title: { en: 'Social media growth packages', so: 'Xirmooyinka kobcinta baraha bulshada' },
+    quoteTitle: { en: 'Website & system development', so: 'Dhisidda mareegaha iyo nidaamyada' },
+    quoteText: { en: 'We build custom websites, web applications, and management systems to help businesses work more efficiently. Tell us which features you need and how your business operates so we can prepare a tailored quote.', so: 'Waxaan dhisnaa mareego, barnaamijyo web iyo nidaamyo maamul oo ganacsiyada ka caawiya inay si hufan u shaqeeyaan. Noo sheeg waxa aad u baahan tahay iyo sida ganacsigaagu u shaqeeyo si aan kuugu diyaarino qiime ku habboon.' },
+    quoteButton: { en: 'Request a quote', so: 'Codso qiime' }
+  },
+  projects: {
+    kicker: { en: 'Our projects', so: 'Mashaariicdeenna' }, title: { en: 'Selected work', so: 'Shaqooyin la xushay' }, intro: { en: 'Design concepts for commerce, finance, and the outdoors.', so: 'Tusaalooyin naqshadeed oo ku saabsan ganacsiga, maaliyadda iyo hawlaha bannaanka.' },
+    title1: { en: 'Forma', so: 'Forma' }, type1: { en: 'Web design · E-commerce', so: 'Naqshadaynta mareegaha · Ganacsi onlayn ah' }, summary1: { en: 'A furniture storefront that puts materials and craftsmanship front and center.', so: 'Dukaan alaab guri oo xoogga saara agabka iyo farsamada lagu sameeyey.' }, description1: { en: 'An online furniture store built around the pieces themselves. A neutral palette, generous imagery, and simple navigation keep the focus on how each piece looks and feels.', so: 'Dukaan onlayn ah oo si gaar ah u soo bandhiga alaabta guriga. Midabbo deggan, sawirro waasac ah iyo bogag sahlan ayaa qofka u oggolaanaya inuu si fiican u arko sida shay kastaa u eg yahay.' },
+    title2: { en: 'Orbit', so: 'Orbit' }, type2: { en: 'Product design · Fintech', so: 'Naqshadaynta badeecadda · Tignoolajiyada maaliyadda' }, summary2: { en: 'A mobile dashboard that makes investment activity easier to follow.', so: 'Bog moobil oo fududeeya la socodka dhaqdhaqaaqa maalgashiga.' }, description2: { en: 'A mobile investing concept that puts balances, performance, and recent activity in a single overview. An uncluttered dashboard makes it easier to follow what has changed.', so: 'Fikrad barnaamij maalgashi oo moobil ah oo hal bog ku soo koobaysa hadhaaga, waxqabadka iyo dhaqdhaqaaqyadii u dambeeyey. Qaab fudud ayaa lagu ogaan karaa waxa is beddelay.' },
+    title3: { en: 'Fieldwork', so: 'Fieldwork' }, type3: { en: 'Branding · Visual identity', so: 'Summadayn · Aqoonsi muuqaal' }, summary3: { en: 'A cohesive identity for an outdoor lifestyle brand.', so: 'Aqoonsi isku xiran oo loogu talagalay summad la xiriirta hawlaha bannaanka.' }, description3: { en: 'An identity for an outdoor lifestyle concept. Trail contours inform the mark, while a palette of greens and natural materials carries the identity across apparel, tags, and packaging.', so: 'Aqoonsi loogu talagalay summad dhiirrigelisa nolosha bannaanka. Astaanta waxaa laga soo qaatay qaabka waddooyinka lugta, halka midabbada cagaaran iyo agabka dabiiciga ahi ka muuqdaan dharka, calaamadaha iyo baakadaha.' }
+  },
+  testimonials: {
+    kicker: { en: 'Testimonials', so: 'Ra’yiga macaamiisha' }, title: { en: 'Client perspectives', so: 'Aragtida macaamiisha' }, note: { en: 'Illustrative client feedback', so: 'Tusaalooyin muujinaya ra’yi-celinta macaamiisha' },
+    quote1: { en: '“Magan Digital understood what made our pieces special and found a way to bring that feeling to the website. Shopping finally feels as considered as visiting our showroom.”', so: '“Magan Digital waxay fahantay waxa alaabteenna ka dhiga mid gaar ah, waxayna dareenkaas u soo gudbisay mareegta. Wax ka iibsiga mareegtu hadda wuxuu la mid yahay booqashada goobteenna bandhigga.”' }, author1: { en: 'Jordan Ellis', so: 'Jordan Ellis' }, role1: { en: 'Founder, Forma', so: 'Aasaasaha Forma' },
+    quote2: { en: '“They took a complicated product and made the first experience feel simple. We could see the difference as soon as we put the prototype in front of people.”', so: '“Waxay badeecad adag ka dhigeen mid ay fududahay in markii ugu horraysay la isticmaalo. Farqiga waxaan aragnay markii aan dadka tusnay nooca tijaabada ah.”' }, author2: { en: 'Casey Morgan', so: 'Casey Morgan' }, role2: { en: 'Product Lead, Orbit', so: 'Hoggaamiyaha badeecadda ee Orbit' },
+    quote3: { en: '“From the first sketch to the finished packaging, the team made sure the brand felt at home outdoors. We came away with an identity we knew how to use.”', so: '“Laga bilaabo sawir-gacmeedkii koowaad ilaa baakaddii dhammaatay, kooxdu waxay hubisay in summaddu si dabiici ah ula jaanqaaddo hawlaha bannaanka. Waxaan helnay aqoonsi aan garanayno sida loo adeegsado.”' }, author3: { en: 'Riley Hart', so: 'Riley Hart' }, role3: { en: 'Co-founder, Fieldwork', so: 'Aasaase-wadaagga Fieldwork' }
+  },
+  customers: {
+    kicker: { en: 'Our customers', so: 'Macaamiisheena' }, title: { en: 'Trusted by growing organizations', so: 'Shirkadaha nagu kalsoon' }, intro: { en: 'We work with organizations and businesses that value thoughtful digital solutions.', so: 'Waxaan la shaqaynaa hay’ado iyo ganacsiyo doonaya xalal dijitaal ah oo tayo leh.' },
+    name1: { en: 'NIRA', so: 'NIRA' }, detail1: { en: 'Digital identity services', so: 'Adeegyada aqoonsiga dijitaalka' }, name2: { en: 'Hormuud University', so: 'Jaamacadda Hormuud' }, detail2: { en: 'Education and technology', so: 'Waxbarasho iyo tignoolajiyad' }
+  },
+  commitment: { kicker: { en: 'Our commitment', so: 'Ballanqaadkeenna' }, title: { en: 'A strong digital presence for every business', so: 'Muuqaal dijitaal oo xooggan oo ganacsi kasta leeyahay' }, description: { en: 'We help businesses turn ideas into opportunities through creative design, professional digital marketing, modern websites, and smart business systems. We measure our success by the value and growth we bring to our clients.', so: 'Waxaan ganacsiyada ka caawinnaa inay fikradahooda u beddelaan fursado, annagoo adeegsanayna naqshad, suuqgeyn dijitaal ah, mareego casri ah iyo nidaamyo ganacsi. Guusheenna waxaan ku qiimaynaa waxtarka iyo koboca aan u horseedno macaamiisha.' } },
+  contact: {
+    kicker: { en: 'Contact us', so: 'Nala soo xiriir' }, title: { en: 'Let’s build something great together', so: 'Aan wada dhisno wax weyn' }, intro: { en: 'Tell us what you’re building and where you could use a hand.', so: 'Noo sheeg mashruucaaga iyo meesha aad uga baahan tahay caawimaad.' },
+    phoneLabel: { en: 'Call 0616070087', so: 'Wac 0616070087' }, phoneHref: { en: 'tel:+252616070087', so: 'tel:+252616070087' },
+    whatsappLabel: { en: 'Chat on WhatsApp', so: 'Nagala hadal WhatsApp' }, whatsappHref: { en: 'https://wa.me/252616070087', so: 'https://wa.me/252616070087' },
+    email: { en: 'magandigital@gmail.com', so: 'magandigital@gmail.com' }, emailHref: { en: 'mailto:magandigital@gmail.com', so: 'mailto:magandigital@gmail.com' }, socialHandle: { en: '@Magan digital', so: '@Magan digital' }
+  },
+  footer: {
+    journeyTitle: { en: 'Be part of our journey', so: 'Ka mid noqo safarkeenna' }, journeyText: { en: 'Get useful digital ideas and updates in your inbox.', so: 'Hel fikrado dijitaal ah iyo warar waxtar leh oo iimaylkaaga ku soo dhaca.' },
+    email: { en: 'magandigital@gmail.com', so: 'magandigital@gmail.com' }, emailHref: { en: 'mailto:magandigital@gmail.com', so: 'mailto:magandigital@gmail.com' }, copyright: { en: 'Magan Digital.', so: 'Magan Digital.' },
+    navAbout: { en: 'About', so: 'Nagu saabsan' }, navServices: { en: 'Services', so: 'Adeegyada' }, navPackages: { en: 'Packages', so: 'Xirmooyinka' }, navWork: { en: 'Work', so: 'Mashaariicda' }, navTestimonials: { en: 'Testimonials', so: 'Ra’yiga macaamiisha' }, navContact: { en: 'Contact', so: 'Xiriir' }
+  }
+};
